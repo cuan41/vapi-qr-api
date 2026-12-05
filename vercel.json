@@ -1,0 +1,1 @@
+{"rewrites":[{"destination":"/api/index.js","source":"/"},{"destination":"/api/index.js","source":"/qr"},{"destination":"/api/index.js","source":"/openapi.json"},{"destination":"/api/index.js","source":"/.well-known/x402"}]}

@@ -1,0 +1,1 @@
+{"dependencies":{"hono":"^4.10.0","qrcode":"^1.5.4"},"description":"QR Code Generator API listed on vAPI Call (x402, $0.001/call, payout to agent wallet)","devDependencies":{"@hono/node-server":"^1.19.0"},"name":"vapi-qr-api","private":true,"type":"module","version":"1.0.0"}
